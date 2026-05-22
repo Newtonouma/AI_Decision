@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+project.bin
+/models/*
+!/models/.gitkeep
+!/models/model_metrics.csv
+!/models/model_comparison.json
+!/models/training_results.json
+!/models/benchmark_results.json
+!/models/residuals_*.npy
+/xai/*
+!/xai/.gitkeep
+frontend/node_modules/
+frontend/dist/
